@@ -9,6 +9,8 @@ One line per entry: title — tags — location. Open only what matches the task
 - initdb refuses root; distro socket dir is not writable — postgresql, ci, linux, tests — lessons.md
 - Import the app only after the schema exists — tests, shopify, prisma — lessons.md
 - Format a date without its time explicitly — i18n, dates, ui — lessons.md
+- Spreading a verified identity into a database row — prisma, auth, security — lessons.md
+- A global header default can silently weaken a route's stricter header — http, security, react-router — lessons.md
 
 ## Projects
 - Where project notes live (not here: this repository is public) — projects — projects/README.md
