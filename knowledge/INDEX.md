@@ -13,6 +13,8 @@ Verified lessons only. This folder is an **Obsidian vault**: open `knowledge/` i
 
 ## Lessons
 
+- [[a-checklist-for-starting-a-small-saas|A checklist for starting a small SaaS]] — playbook (start here for a new project)
+
 - [[pooled-connections-break-multi-statement-sqlite-migrations|Pooled connections break multi-statement SQLite migrations]] — sqlite, prisma, migrations, tests
 - [[on-conflict-with-a-target-does-not-cover-the-primary-key|ON CONFLICT with a target does not cover the primary key]] — postgresql, concurrency, upsert
 - [[a-new-column-on-a-core-table-breaks-fixed-migration-fixtures|A new column on a core table breaks fixed-migration fixtures]] — prisma, schema, tests
@@ -22,10 +24,17 @@ Verified lessons only. This folder is an **Obsidian vault**: open `knowledge/` i
 - [[spreading-a-verified-identity-into-a-database-row|Spreading a verified identity into a database row]] — prisma, auth, security
 - [[a-global-header-default-can-silently-weaken-a-route-s-strict|A global header default can silently weaken a route's stricter header]] — http, security, react-router
 - [[a-counter-claim-does-not-stop-a-second-in-flight-send|A counter claim does not stop a second in-flight send]] — concurrency, tests
+- [[send-transactional-email-exactly-once|Send transactional e-mail exactly once]] — email, concurrency, security
+- [[unsubscribe-links-without-storing-the-address|Unsubscribe links without storing the address]] — email, security, privacy
+- [[public-links-come-from-configuration-not-the-host-header|Public links come from configuration, not the Host header]] — email, security, http
+- [[html-e-mails-that-render-everywhere|HTML e-mails that render everywhere]] — email, ui, security
+- [[new-sending-domain-dns-traps|New sending domain: DNS traps]] — email, dns
+- [[node-fetch-ignores-the-https-proxy|Node fetch ignores the HTTPS proxy]] — linux, http
+- [[scheduled-reminders-with-a-window-and-a-key|Scheduled reminders with a window and a key]] — email, concurrency, tests
 
 ## Topics
 
-[[auth]] · [[ci]] · [[concurrency]] · [[dates]] · [[http]] · [[i18n]] · [[linux]] · [[migrations]] · [[postgresql]] · [[prisma]] · [[react-router]] · [[schema]] · [[security]] · [[shopify]] · [[sqlite]] · [[tests]] · [[ui]] · [[upsert]]
+[[auth]] · [[ci]] · [[concurrency]] · [[dates]] · [[dns]] · [[email]] · [[http]] · [[i18n]] · [[linux]] · [[migrations]] · [[playbook]] · [[postgresql]] · [[prisma]] · [[privacy]] · [[react-router]] · [[schema]] · [[security]] · [[shopify]] · [[sqlite]] · [[tests]] · [[ui]] · [[upsert]]
 
 ## Projects
 

@@ -11,3 +11,4 @@ Lessons about **tests**:
 - [[initdb-refuses-root-distro-socket-dir-is-not-writable]]
 - [[import-the-app-only-after-the-schema-exists]]
 - [[a-counter-claim-does-not-stop-a-second-in-flight-send]]
+- [[scheduled-reminders-with-a-window-and-a-key]]
