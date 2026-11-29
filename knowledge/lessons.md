@@ -43,3 +43,17 @@ Symptom: "le 1 déc. 2026, 12 h 00" where only a date was intended; "09 h 00 à 
 Cause: a shared `displayDate` helper used `dateStyle` and `timeStyle` together.
 Fix: a dedicated `Intl.DateTimeFormat(locale, { timeZone, dateStyle: "long" })` for dates; times formatted separately. Verified in screenshots.
 Avoid: check every rendered date in screenshots; format with the business's time zone.
+
+### Spreading a verified identity into a database row — 2026-11-28
+Tags: prisma, auth, security
+Symptom: account creation failed with `PrismaClientValidationError` only with a real session, while unit tests (minimal identity objects) passed.
+Cause: the identity object was spread into `create({ data })`; a real verified session also carries session id, auth time and e-mail.
+Fix: build the row from explicit fields (`issuer`, `subject`). Caught by an HTTP test using real signed tokens.
+Avoid: never spread request or session objects into writes; test with the same objects production produces.
+
+### A global header default can silently weaken a route's stricter header — 2026-11-28
+Tags: http, security, react-router
+Symptom: a page sending `Referrer-Policy: no-referrer` (token in URL) was served with `strict-origin-when-cross-origin`.
+Cause: the server entry set the referrer policy on every response after routes set theirs.
+Fix: the global default only applies when the route did not ask for a stricter value. Verified with an HTTP test on the header. Note: React Router 7 already refuses cross-site action POSTs (400) before route code runs; keep an explicit origin check for requests without `Origin`.
+Avoid: global security headers may tighten, never loosen, what a route set.
