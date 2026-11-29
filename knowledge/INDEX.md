@@ -21,6 +21,7 @@ Verified lessons only. This folder is an **Obsidian vault**: open `knowledge/` i
 - [[format-a-date-without-its-time-explicitly|Format a date without its time explicitly]] — i18n, dates, ui
 - [[spreading-a-verified-identity-into-a-database-row|Spreading a verified identity into a database row]] — prisma, auth, security
 - [[a-global-header-default-can-silently-weaken-a-route-s-strict|A global header default can silently weaken a route's stricter header]] — http, security, react-router
+- [[a-counter-claim-does-not-stop-a-second-in-flight-send|A counter claim does not stop a second in-flight send]] — concurrency, tests
 
 ## Topics
 
