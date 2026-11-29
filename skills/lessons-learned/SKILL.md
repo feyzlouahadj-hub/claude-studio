@@ -1,34 +1,50 @@
 ---
 name: lessons-learned
-description: Record or look up verified lessons in the personal knowledge base (~/.claude/knowledge). Use after solving a non-obvious bug, environment trap or design mistake with a verified fix; before starting work that resembles a past problem; or when the user says to remember, note or capitalize on something.
+description: Record or look up verified lessons in the personal knowledge base, an Obsidian vault of Markdown notes (~/.claude/knowledge). Use after solving a non-obvious bug, environment trap or design mistake with a verified fix; before starting work that resembles a past problem; or when the user says to remember, note or capitalize on something.
 ---
 
-# Lessons learned
+# Lessons learned (Obsidian vault)
 
-The knowledge base is `~/.claude/knowledge/` (source of truth: the `claude-studio` repository, `knowledge/`).
+The knowledge base is `~/.claude/knowledge/` (source of truth: the `claude-studio` repository, `knowledge/`). It is a plain Obsidian vault: Markdown notes with YAML front matter and `[[wikilinks]]`. Read and write the files directly; no Obsidian plugin or server is needed.
 
 ## Look up
 
-1. Read `INDEX.md` (one line per entry, with tags).
-2. Open only the entries whose tags match the task (stack, project, symptom).
+1. Read `INDEX.md` (home page: lessons and topics).
+2. Open only the notes or `topics/<tag>.md` pages that match the task (stack, area, symptom).
 
 ## Record
 
-Add an entry only when **all** are true: the problem was non-obvious, the root cause is understood, and the fix was verified (test, reproduction or measurement).
+Add a note only when **all** are true: the problem was non-obvious, the root cause is understood, and the fix was verified (test, reproduction or measurement).
 
-1. General lessons go to `knowledge/lessons.md`. Project-specific lessons go to that project's own repository (e.g. its `docs/`), because the studio repository is public.
-2. Format, in English, at most ~8 lines:
+1. Create `knowledge/lessons/<kebab-title>.md`, in English:
    ```markdown
-   ### <short title> — <YYYY-MM-DD>
-   Tags: <stack>, <area>, <project or general>
-   Symptom: <what was observed, exact error if any>
-   Cause: <root cause>
-   Fix: <what worked, and how it was verified>
-   Avoid: <the rule to follow next time>
+   ---
+   title: "<short title>"
+   date: <YYYY-MM-DD>
+   type: lesson
+   tags: [<stack>, <area>]
+   ---
+
+   # <short title>
+
+   **Topics:** [[<tag>]] · [[<tag>]]
+
+   ## Symptom
+   <what was observed, exact error if any>
+
+   ## Cause
+   <root cause>
+
+   ## Fix (verified)
+   <what worked, and how it was verified>
+
+   ## Avoid
+   <the rule to follow next time>
    ```
-3. Add one line to `INDEX.md`: `- <title> — <tags> — <file>#<anchor>`.
-4. Never record secrets, tokens, personal or customer data, prices, business decisions or private repository names in the studio: it is public.
+2. For each tag, add `- [[<note-file-name>]]` to `knowledge/topics/<tag>.md` (create the topic page if missing, same format as the others).
+3. Add one line under **Lessons** in `INDEX.md`: `- [[<note-file-name>|<title>]] — <tags>`.
+4. Project-specific lessons go to that project's own repository (e.g. its `docs/`): the studio repository is public. Never record secrets, tokens, personal or customer data, prices, business decisions or private repository names here.
 
 ## Persisting
 
-Files in `~/.claude` disappear with a cloud container. To keep an entry, commit it to the `claude-studio` repository (branch, pull request) when that repository is available in the session; otherwise tell the user the entry is local only.
+Files in `~/.claude` disappear with a cloud container. To keep a note, commit it to the `claude-studio` repository (branch, pull request) when that repository is available in the session; otherwise tell the user the note is local only.

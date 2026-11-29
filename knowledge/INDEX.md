@@ -1,16 +1,31 @@
-# Knowledge index
+---
+type: index
+---
 
-One line per entry: title — tags — location. Open only what matches the task.
+# Knowledge base
 
-## General (`lessons.md`)
-- Pooled connections break multi-statement SQLite migrations — sqlite, prisma, migrations, tests — lessons.md
-- ON CONFLICT with a target does not cover the primary key — postgresql, concurrency, upsert — lessons.md
-- A new column on a core table breaks fixed-migration fixtures — prisma, schema, tests — lessons.md
-- initdb refuses root; distro socket dir is not writable — postgresql, ci, linux, tests — lessons.md
-- Import the app only after the schema exists — tests, shopify, prisma — lessons.md
-- Format a date without its time explicitly — i18n, dates, ui — lessons.md
-- Spreading a verified identity into a database row — prisma, auth, security — lessons.md
-- A global header default can silently weaken a route's stricter header — http, security, react-router — lessons.md
+Verified lessons only. This folder is an **Obsidian vault**: open `knowledge/` in Obsidian (Open folder as vault) to browse it and see the graph. Claude reads and writes the same Markdown files directly; no plugin or server is needed.
+
+## How Claude uses it
+
+1. Read this page, then open only the lessons or topics that match the task.
+2. After a verified fix, add one note in `lessons/` (see the `lessons-learned` skill) and link it from its topics and from this page.
+
+## Lessons
+
+- [[pooled-connections-break-multi-statement-sqlite-migrations|Pooled connections break multi-statement SQLite migrations]] — sqlite, prisma, migrations, tests
+- [[on-conflict-with-a-target-does-not-cover-the-primary-key|ON CONFLICT with a target does not cover the primary key]] — postgresql, concurrency, upsert
+- [[a-new-column-on-a-core-table-breaks-fixed-migration-fixtures|A new column on a core table breaks fixed-migration fixtures]] — prisma, schema, tests
+- [[initdb-refuses-root-distro-socket-dir-is-not-writable|initdb refuses root; distro socket dir is not writable]] — postgresql, ci, linux, tests
+- [[import-the-app-only-after-the-schema-exists|Import the app only after the schema exists]] — tests, shopify, prisma
+- [[format-a-date-without-its-time-explicitly|Format a date without its time explicitly]] — i18n, dates, ui
+- [[spreading-a-verified-identity-into-a-database-row|Spreading a verified identity into a database row]] — prisma, auth, security
+- [[a-global-header-default-can-silently-weaken-a-route-s-strict|A global header default can silently weaken a route's stricter header]] — http, security, react-router
+
+## Topics
+
+[[auth]] · [[ci]] · [[concurrency]] · [[dates]] · [[http]] · [[i18n]] · [[linux]] · [[migrations]] · [[postgresql]] · [[prisma]] · [[react-router]] · [[schema]] · [[security]] · [[shopify]] · [[sqlite]] · [[tests]] · [[ui]] · [[upsert]]
 
 ## Projects
-- Where project notes live (not here: this repository is public) — projects — projects/README.md
+
+- [[projects/README|Where project notes live]] (not here: this repository is public)
