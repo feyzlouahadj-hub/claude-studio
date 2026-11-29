@@ -20,7 +20,7 @@ Cloud sessions: the environment's setup script clones this repository and runs `
 | `skills/` | 12 skills for gaps not covered by official plugins (below) |
 | `agents/verifier.md` | Runs a project's checks and reports facts only |
 | `agents/ui-reviewer.md` | Screenshots in phone/desktop, light/dark, and a UI review |
-| `knowledge/` | Verified general lessons (`lessons.md`) and `INDEX.md`; project notes stay in each project's repository |
+| `knowledge/` | **Obsidian vault** of verified lessons: one note per lesson (`lessons/`), topic pages (`topics/`), home page `INDEX.md`; project notes stay in each project's repository |
 | `scripts/validate.mjs` | Checks skills and agents (front matter, trigger descriptions, size, private-data patterns) |
 
 ## Coverage of the 25 target skills
@@ -52,6 +52,16 @@ Cloud sessions: the environment's setup script clones this repository and runs `
 | 23 | Multi-Agent Orchestration | `multi-agent-orchestration` (here) + `feature-dev` plugin |
 | 24 | Context Management | `context-economy` (here) |
 | 25 | Refactoring | built-in `/simplify` + `pr-review-toolkit` code-simplifier |
+
+## Browse the memory in Obsidian
+
+1. Install Obsidian (free) on your computer and clone this repository.
+2. Obsidian → *Open folder as vault* → choose `claude-studio/knowledge`.
+3. Open `INDEX.md`; the graph view (Ctrl/Cmd+G) shows lessons linked by topic.
+
+Claude reads and writes the same files; pull the repository to see new notes.
+
+The vault is installed in `~/.claude/knowledge`, outside your projects. In cloud sessions (auto permission mode) Claude reads it without prompting (verified). In an interactive session Claude asks once before reading it; approve it for the session, or add `~/.claude/knowledge` to your allowed directories yourself if you want no prompt. The installer never changes permission settings.
 
 ## Maintaining
 

@@ -45,6 +45,29 @@ async function scan(dir) {
   }
 }
 await scan(root);
+
+// Obsidian vault: every [[link]] must resolve to a note (by path or name).
+const notes = new Map();
+async function collect(dir) {
+  for (const e of await readdir(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) await collect(p);
+    else if (e.name.endsWith(".md")) notes.set(p, await readFile(p, "utf8"));
+  }
+}
+const vault = path.join(root, "knowledge");
+await collect(vault);
+const names = new Set(
+  [...notes.keys()].flatMap((p) => {
+    const rel = path.relative(vault, p).replace(/\.md$/, "");
+    return [rel, path.basename(rel)];
+  }),
+);
+for (const [p, text] of notes)
+  for (const [, target] of text.matchAll(/\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]/g))
+    if (!names.has(target.trim()))
+      problems.push(`${path.relative(root, p)}: broken link [[${target}]]`);
+console.log(`vault: ${notes.size} notes`);
 console.log(`skills description budget: ${descriptionChars} characters (~${Math.round(descriptionChars / 4)} tokens per session)`);
 if (problems.length) { console.log(problems.join("\n")); process.exit(1); }
 console.log("OK");
