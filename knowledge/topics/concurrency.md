@@ -7,3 +7,4 @@ type: topic
 Lessons about **concurrency**:
 
 - [[on-conflict-with-a-target-does-not-cover-the-primary-key]]
+- [[a-counter-claim-does-not-stop-a-second-in-flight-send]]

@@ -10,3 +10,4 @@ Lessons about **tests**:
 - [[a-new-column-on-a-core-table-breaks-fixed-migration-fixtures]]
 - [[initdb-refuses-root-distro-socket-dir-is-not-writable]]
 - [[import-the-app-only-after-the-schema-exists]]
+- [[a-counter-claim-does-not-stop-a-second-in-flight-send]]
