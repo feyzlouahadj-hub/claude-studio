@@ -12,3 +12,4 @@ Lessons about **tests**:
 - [[import-the-app-only-after-the-schema-exists]]
 - [[a-counter-claim-does-not-stop-a-second-in-flight-send]]
 - [[scheduled-reminders-with-a-window-and-a-key]]
+- [[an-error-class-from-one-prisma-client-misses-the-other-s-errors]]

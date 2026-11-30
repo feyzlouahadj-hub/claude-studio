@@ -24,6 +24,7 @@ Verified lessons only. This folder is an **Obsidian vault**: open `knowledge/` i
 - [[spreading-a-verified-identity-into-a-database-row|Spreading a verified identity into a database row]] — prisma, auth, security
 - [[a-global-header-default-can-silently-weaken-a-route-s-strict|A global header default can silently weaken a route's stricter header]] — http, security, react-router
 - [[a-counter-claim-does-not-stop-a-second-in-flight-send|A counter claim does not stop a second in-flight send]] — concurrency, tests
+- [[an-error-class-from-one-prisma-client-misses-the-other-s-errors|An error class from one Prisma client misses the other's errors]] — prisma, postgresql, tests
 - [[send-transactional-email-exactly-once|Send transactional e-mail exactly once]] — email, concurrency, security
 - [[unsubscribe-links-without-storing-the-address|Unsubscribe links without storing the address]] — email, security, privacy
 - [[public-links-come-from-configuration-not-the-host-header|Public links come from configuration, not the Host header]] — email, security, http
