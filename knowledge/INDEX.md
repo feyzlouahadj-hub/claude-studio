@@ -13,6 +13,7 @@ Verified lessons only. This folder is an **Obsidian vault**: open `knowledge/` i
 
 ## Lessons
 
+- [[react-router-actions-fail-behind-an-https-proxy|React Router actions fail behind an HTTPS proxy]] — react-router, http, security
 - [[a-checklist-for-starting-a-small-saas|A checklist for starting a small SaaS]] — playbook (start here for a new project)
 
 - [[pooled-connections-break-multi-statement-sqlite-migrations|Pooled connections break multi-statement SQLite migrations]] — sqlite, prisma, migrations, tests
