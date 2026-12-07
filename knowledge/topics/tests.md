@@ -12,3 +12,5 @@ Lessons about **tests**:
 - [[import-the-app-only-after-the-schema-exists]]
 - [[a-counter-claim-does-not-stop-a-second-in-flight-send]]
 - [[scheduled-reminders-with-a-window-and-a-key]]
+- [[ssr-attribute-order-breaks-html-scraping-tests]]
+- [[today-is-the-tenant-s-local-date-not-utc]]

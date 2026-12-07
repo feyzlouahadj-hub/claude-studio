@@ -31,6 +31,10 @@ Verified lessons only. This folder is an **Obsidian vault**: open `knowledge/` i
 - [[new-sending-domain-dns-traps|New sending domain: DNS traps]] — email, dns
 - [[node-fetch-ignores-the-https-proxy|Node fetch ignores the HTTPS proxy]] — linux, http
 - [[scheduled-reminders-with-a-window-and-a-key|Scheduled reminders with a window and a key]] — email, concurrency, tests
+- [[react-router-skips-revalidation-after-a-4xx-action|React Router skips revalidation after a 4xx action]] — react-router, ui
+- [[server-only-module-imported-by-a-route-component|Server-only module imported by a route component]] — react-router, ci
+- [[ssr-attribute-order-breaks-html-scraping-tests|SSR attribute order breaks HTML-scraping tests]] — tests, react-router
+- [[today-is-the-tenant-s-local-date-not-utc|Today is the tenant's local date, not UTC]] — dates, tests
 
 ## Topics
 
